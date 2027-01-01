@@ -16,7 +16,7 @@
   <a href="https://replikant.net/#babierlos_bl"><img src="/.github/bilder/knopf_debian.svg" height="56" alt="Für Debian laden (.deb-Paket, Debian 13)"></a>
   <a href="https://replikant.net/handbuecher/babierlos_handbuch.html"><img src="/.github/bilder/knopf_handbuch.svg" height="56" alt="Handbuch lesen"></a>
 </p>
-<p align="center">Zum Laden bitte diese Buttons verwenden. Unter „Code“ gibt es nur den Quellcode.</p>
+<p align="center">Bitte über diese Buttons herunterladen. Unter „Code“ gibt es nur den Quellcode.</p>
 <p align="center"><sub>Version 1.14.1 · Beta · kostenlos · GPL-3.0-or-later · Oberfläche und Handbuch Deutsch und Englisch</sub></p>
 
 ![Hauptfenster: links Filter, in der Mitte die Dokumentliste, rechts eine geöffnete Stromrechnung mit ihren Angaben](/.github/bilder/babierlos.png)
