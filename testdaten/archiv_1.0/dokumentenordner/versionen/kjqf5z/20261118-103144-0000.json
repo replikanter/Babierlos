@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "id": "kjqf5z",
+ "version": "20261118-103144-0000",
+ "zeit": "2026-11-18T10:31:44Z",
+ "anlass": "Angaben",
+ "titel": "miete",
+ "angaben": {
+  "titel": "miete",
+  "datum": "2026-11-18",
+  "datum_quelle": "datei",
+  "korrespondent": "",
+  "typ": "",
+  "tags": [],
+  "notiz": "",
+  "pruefen": true,
+  "faellig_erledigt": false,
+  "felder": {}
+ },
+ "pdf": false
+}

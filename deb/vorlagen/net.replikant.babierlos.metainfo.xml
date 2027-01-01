@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.replikant.babierlos</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Babierlos</name>
+  <summary>Paperless document archive</summary>
+  <summary xml:lang="de">Dokumentenarchiv fürs papierlose Büro</summary>
+  <description>
+    <p>Import, scan and search your documents on your own computer. Originals are kept, text recognition makes them searchable.</p>
+    <p xml:lang="de">Dokumente importieren, scannen und durchsuchen – auf dem eigenen Rechner. Die Originale bleiben erhalten, Texterkennung macht sie durchsuchbar.</p>
+    <p>Author: Bernhard Lickert, developed with Claude (Anthropic). Use at your own risk; no warranty.</p>
+  </description>
+  <developer id="net.replikant"><name>Bernhard Lickert</name></developer>
+  <url type="homepage">https://replikant.net/</url>
+  <launchable type="desktop-id">net.replikant.babierlos.desktop</launchable>
+  <provides><binary>babierlos</binary></provides>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="@FASSUNG@" date="@DATUM@" type="@ART@"/></releases>
+</component>

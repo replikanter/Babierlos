@@ -1,0 +1,131 @@
+Babierlos – Fremdbestandteile und ihre Lizenzen
+===================================================
+
+Babierlos verwendet die folgenden fremden Bestandteile. Diese behalten ihre eigenen Lizenzen.
+Maßgeblich sind immer die Lizenzdateien der jeweils installierten bzw. in die EXE
+eingebauten Fassung; die Angaben in A bis F sind der Stand vom 19.12.2026 (abgeglichen mit den Metadaten und
+Lizenzdateien der Pakete, nicht mit der gebauten EXE). Für das Debian-Paket (.deb) gilt Abschnitt G (Stand 23.12.2026).
+
+Die vollständigen Lizenztexte stehen in THIRD-PARTY-LICENSES.txt. Die EXE enthält eine eigene Fassung dieser Datei, beim
+Bau erzeugt aus den wirklich eingebauten Paketen; dazu können Pakete gehören, die unten nicht stehen (etwa brotli oder
+typing_extensions, wenn sie auf dem Bau-Rechner installiert sind). Im Programm zeigt beides: Hilfe → „Über Babierlos“ →
+„Fremdlizenzen lesen“.
+
+Babierlos selbst
+-------------------
+Babierlos steht seit Version 1.8.1 unter der GNU General Public License, Version 3 oder – nach Ihrer Wahl –
+jeder späteren Version (GPL-3.0-or-later). Den Lizenztext enthält die Datei LICENSE. Das gilt für den eigenen
+Quelltext, das Programmsymbol und die mitgelieferten Hinweis- und Handbuchtexte. Die fremden Bestandteile
+unten behalten ihre eigenen Lizenzen.
+
+A) Python-Pakete (Pflicht; in der EXE fest eingebaut)
+-----------------------------------------------------
+Pillow            Bildverarbeitung              MIT-CMU (früher HPND)            https://python-pillow.org
+pypdf             PDF zusammenbauen/lesen       BSD-3-Clause                     https://pypdf.readthedocs.io
+pypdfium2         PDF-Seiten darstellen         Apache-2.0 oder BSD-3-Clause;    https://github.com/pypdfium2-team/pypdfium2
+                  (enthält PDFium)              PDFium: BSD-3-Clause/Apache-2.0
+                                                weitere: Lizenzen der PDFium-Abhängigkeiten
+                                                (Ordner BUILD_LICENSES im Paket pypdfium2)
+certifi           Wurzelzertifikate für         MPL-2.0                          https://github.com/certifi/python-certifi
+                  https-Verbindungen
+jeepney           D-Bus-Verbindung für das      MIT                              https://gitlab.com/takluyver/jeepney
+                  Symbol im Infobereich
+                  (nur unter Linux)
+cryptography      Zertifikat für die            Apache-2.0 oder BSD-3-Clause;    https://cryptography.io
+                  Handy-Übergabe (ab 1.11.0;    die Pakete enthalten OpenSSL
+                  nur dafür gebraucht)          (Apache-2.0), Lizenzdateien im
+                                                Paket cryptography
+Python            Laufzeit; in der EXE          PSF-Lizenz 2.0 (Python Software  https://www.python.org
+                  eingebaut                     Foundation)
+
+B) Optional: HEIC-Fotos (in der EXE eingebaut, wenn beim Bau vorhanden)
+-----------------------------------------------------------------------
+pi-heif           HEIC/HEIF nur LESEN           Python-Teil BSD-3-Clause;        https://pypi.org/project/pi-heif
+                                                eingebundene Bibliotheken:
+  libheif         HEIF-Dekoder                  LGPL-3.0                         https://github.com/strukturag/libheif
+  libde265        HEVC-Dekoder                  LGPL-3.0                         https://github.com/strukturag/libde265
+
+Hinweis zur LGPL: libheif und libde265 liegen als eigene Programmbibliotheken bei und werden
+nicht verändert. Den Quelltext erhalten Sie über die oben genannten Adressen.
+In pi-heif 1.4.0 sind laut dessen Lizenzdatei libheif v1.18.1 und libde265 v1.0.15 enthalten; die in
+Ihrer EXE eingebauten Fassungen können davon abweichen. Den Quelltext genau dieser Fassungen finden
+Sie dort unter den Versionsmarken (Tags). Es wird kein
+HEVC-Kodierer (x265) und kein AVIF-Kodierer mitgeliefert; Babierlos schreibt keine HEIC-Dateien.
+Die Python-Variante darf stattdessen pillow-heif verwenden, wenn der Nutzer es selbst installiert hat;
+dessen Räder enthalten laut Projektdokumentation weitere Bibliotheken (u. a. x265, GPL-2.0-or-later).
+Die EXE aus dem Bau-Skript enthält pillow-heif ausdrücklich NICHT.
+
+C) Zum Bauen der EXE (nicht Teil der Software selbst)
+-----------------------------------------------------
+PyInstaller       EXE-Bau                       GPL-2.0-or-later mit Ausnahme, die beliebige
+                                                Lizenzen für damit gebaute Programme erlaubt   https://pyinstaller.org
+
+D) Zusatzprogramme, die Sie selbst installieren (werden NICHT mitgeliefert)
+---------------------------------------------------------------------------
+Tesseract OCR     Texterkennung                 Apache-2.0                       https://github.com/tesseract-ocr/tesseract
+LibreOffice       Word/Excel/Open-Doc-Import    MPL-2.0 (und weitere)            https://www.libreoffice.org
+Ghostscript       PDF/A-Umwandlung (ab 0.9.0)   AGPL-3.0 (Artifex; auch kommerziell lizenzierbar)   https://ghostscript.com
+                  Wird nur nach Ihrer Zustimmung heruntergeladen und installiert, nie mitgeliefert.
+Chromium/Chrome/Edge/Firefox  Oberfläche        jeweils eigene Lizenz des Browsers
+
+E) Testdaten (nur in testdaten\, nur von den automatischen Tests gelesen)
+-------------------------------------------------------------------------
+word6_datumsfeld_poi_Bug60942.doc – Apache POI, Apache License 2.0
+erechnung\*.pdf – Mustangproject, © 2014 Jochen Staerk, Apache License 2.0 (erechnung\NOTICE-Mustangproject.txt)
+erechnung\*.xml – KoSIT, XRechnung-Testsuite, Apache License 2.0
+Herkunft jeder Datei: testdaten\HERKUNFT.txt; Lizenztext: testdaten\erechnung\LICENSE-Apache-2.0.txt
+
+F) Programmsymbol
+-----------------
+Programmsymbol, Logo in der Oberfläche und Favicon (babierlos.ico, babierlos.png, web/logo.png,
+web/favicon.png): © 2026 Bernhard Lickert. Der Entwurf (drei Dokumentkarten) stammt vom Autor; die
+Bereinigung und das Band wurden mit Skripten aus werkzeuge/ erzeugt. Es sind keine fremden Bildteile
+enthalten. Das Symbol steht wie das übrige Programm unter GPL-3.0-or-later (Entscheidung des Autors, 18.12.2026).
+
+G) Das Debian-Paket (.deb, ab 1.12.0)
+-------------------------------------
+Die .deb bringt folgende Python-Pakete unverändert von pypi.org mit (Ordner /usr/lib/babierlos/pakete). Die
+vollständigen Lizenztexte liegen dort in den Ordnern *.dist-info/licenses; eine Übersicht steht in
+/usr/share/doc/babierlos/copyright.
+
+certifi       2026.11.20   MPL-2.0
+cffi          2.1.1        MIT-0                        Anbindung an C-Bibliotheken, gebraucht von cryptography
+cryptography  51.0.1       Apache-2.0 oder BSD-3-Clause; enthält OpenSSL 4.1.1 (Apache-2.0)
+jeepney       0.9.0        MIT
+pi-heif       1.4.0        BSD-3-Clause; Bibliotheken LGPL-3.0 (siehe unten)
+pillow        13.0.0       MIT-CMU; enthält weitere Bibliotheken, Lizenzen in seiner Datei LICENSE
+pycparser     3.12         BSD-3-Clause                 gebraucht von cffi
+pypdf         7.4.2        BSD-3-Clause
+pypdfium2     5.16.0       Apache-2.0 oder BSD-3-Clause; PDFium und Abhängigkeiten im Ordner BUILD_LICENSES
+
+HEIC-Bibliotheken in der .deb: libheif 1.23.0 und libde265 1.1.0 (beide LGPL-3.0, von der Laufzeit abgefragt am
+23.12.2026). Die Lizenzdatei von pi-heif 1.4.0 nennt noch ältere Fassungen; maßgeblich sind die hier genannten.
+Quelltext: https://github.com/strukturag/libheif/tree/v1.23.0 und https://github.com/strukturag/libde265/tree/v1.1.0
+Die Bibliotheken liegen als eigene Dateien im Ordner pi_heif.libs und sind unverändert.
+
+Python, Tesseract, Chromium, LibreOffice und Ghostscript liegen nicht bei; sie kommen aus Debian.
+
+H) Rechenwege im QR-Code-Erzeuger (babierlos_qr.py)
+---------------------------------------------------
+Einige kurze Rechenwege (Format- und Versionsbits, Reed-Solomon) gleichen der "QR Code generator library" von
+Project Nayuki, https://www.nayuki.io/page/qr-code-generator-library (MIT License). Festgestellt beim Vergleich am
+01.01.2027; vorsorglich der Lizenztext:
+
+Copyright (c) Project Nayuki. (MIT License)
+https://www.nayuki.io/page/qr-code-generator-library
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+- The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+- The Software is provided "as is", without warranty of any kind, express or
+  implied, including but not limited to the warranties of merchantability,
+  fitness for a particular purpose and noninfringement. In no event shall the
+  authors or copyright holders be liable for any claim, damages or other
+  liability, whether in an action of contract, tort or otherwise, arising from,
+  out of or in connection with the Software or the use or other dealings in the
+  Software.

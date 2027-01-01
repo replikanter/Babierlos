@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "hinweis": "Eigene Felder je Dokument (Kennung, Name, Art). Verwalten unter Verwalten → Eigene Felder. Werte stehen in den Dokument-JSON unter \"felder\".",
+ "felder": [
+  {
+   "id": "betrag",
+   "name": "Betrag",
+   "art": "betrag"
+  },
+  {
+   "id": "faelligkeit",
+   "name": "Fälligkeit",
+   "art": "datum"
+  },
+  {
+   "id": "bezahlt",
+   "name": "Bezahlt",
+   "art": "ja_nein"
+  },
+  {
+   "id": "ablageort",
+   "name": "Ablageort",
+   "art": "text"
+  },
+  {
+   "id": "menge",
+   "name": "Menge",
+   "art": "zahl"
+  }
+ ]
+}

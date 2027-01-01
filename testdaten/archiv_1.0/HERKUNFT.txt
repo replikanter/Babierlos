@@ -1,0 +1,8 @@
+Musterordner archiv_1.0 (Babierlos-BL 1.0.0, 18.11.2026)
+Alle Dokumente sind erfunden (Muster-Namen, Beispiel-Adressen, keine echten Daten). Erzeugt mit dem Programm selbst über das Skript
+archiv_muster_erzeugen.py (Claude-Pruefskripte\1.0.0). Der Ordner ist eingefroren: Er wird nie neu erzeugt, damit der Test zeigt,
+ob eine spätere Version einen Dokumentenordner der Fassung 1.0.0 ohne Verlust öffnet (Formatzusage).
+dokumentenordner\          Dokumentenordner mit 7 Dokumenten: aktiv, frühere Stände (Angaben und Seiten), Papierkorb, Löschmarke,
+                           E-Rechnung (XML), Foto (PNG), E-Mail (eml), eigene Felder, Themen, Regel, Ansicht, Korrespondenten-Kennzeichen
+einstellungen_export.json  Einstellungs-Export (Format Babierlos-BL-Einstellungen 1)
+ERWARTUNG.json             Soll-Zustand (Prüfsummen, Angaben, Stände); nicht von Hand ändern

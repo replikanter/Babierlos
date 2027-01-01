@@ -1,0 +1,17 @@
+{
+ "format": 1,
+ "hinweis": "Regeln werden beim Import auf den erkannten Text (und den Dateinamen) angewandt. Korrespondent und Typ: die erste passende Regel gewinnt; Tags aller passenden Regeln werden hinzugefügt. Suchbegriffe passen am Wortanfang, Groß-/Kleinschreibung und Umlaute spielen keine Rolle.",
+ "regeln": [
+  {
+   "name": "Stadtwerke",
+   "suchbegriffe": [
+    "stadtwerke beispielstadt"
+   ],
+   "korrespondent": "Stadtwerke Beispielstadt",
+   "typ": "Rechnung",
+   "tags": [
+    "Strom"
+   ]
+  }
+ ]
+}

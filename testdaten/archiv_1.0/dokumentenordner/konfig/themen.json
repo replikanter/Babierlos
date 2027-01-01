@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "hinweis": "Feste Themen-Tags (Vorschläge im Tag-Feld). Erweiterbar unter Verwalten → Themen.",
+ "themen": [
+  "Haus",
+  "Strom",
+  "Steuer"
+ ]
+}

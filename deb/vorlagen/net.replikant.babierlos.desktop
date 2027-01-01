@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Babierlos
+GenericName=Document archive
+GenericName[de]=Dokumentenarchiv
+Comment=Paperless document archive
+Comment[de]=Dokumentenarchiv fürs papierlose Büro
+Exec=babierlos
+Icon=babierlos
+Terminal=false
+Categories=Office;
+Keywords=PDF;OCR;Scan;Archive;
+Keywords[de]=PDF;Texterkennung;Scannen;Archiv;Dokumente;

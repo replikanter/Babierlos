@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "hinweis": "Kennzeichen je Korrespondent (zusätzlich zum Namen) für die automatische Erkennung beim Import. Bearbeiten unter Verwalten → Korrespondent-Erkennung.",
+ "korrespondenten": [
+  {
+   "name": "Stadtwerke Beispielstadt",
+   "kennzeichen": [
+    "stadtwerke-beispielstadt.example"
+   ],
+   "nie_automatisch": false
+  }
+ ]
+}

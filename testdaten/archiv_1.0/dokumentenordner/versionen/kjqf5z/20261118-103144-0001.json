@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "id": "kjqf5z",
+ "version": "20261118-103144-0001",
+ "zeit": "2026-11-18T10:31:44Z",
+ "anlass": "Angaben ergänzt",
+ "titel": "Mietvertrag",
+ "angaben": {
+  "titel": "Mietvertrag",
+  "datum": "2024-03-01",
+  "datum_quelle": "manuell",
+  "korrespondent": "Hausverwaltung Beispiel",
+  "typ": "Vertrag",
+  "tags": [
+   "Haus"
+  ],
+  "notiz": "",
+  "pruefen": true,
+  "faellig_erledigt": false,
+  "felder": {}
+ },
+ "pdf": false
+}

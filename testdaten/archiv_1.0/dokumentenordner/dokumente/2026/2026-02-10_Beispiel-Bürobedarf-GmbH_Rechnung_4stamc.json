@@ -1,0 +1,42 @@
+{
+ "id": "4stamc",
+ "erzeugt_mit": "Babierlos-BL 1.0.0",
+ "titel": "Rechnung RE-2026-0007 – Beispiel Bürobedarf GmbH",
+ "datum": "2026-02-10",
+ "datum_quelle": "erechnung",
+ "korrespondent": "Beispiel Bürobedarf GmbH",
+ "typ": "Rechnung",
+ "tags": [
+  "Steuer"
+ ],
+ "notiz": "",
+ "quelle": "Datei",
+ "seiten": 1,
+ "ocr": "vorhanden",
+ "ocr_sprache": "",
+ "pdf": "dokumente/2026/2026-02-10_Beispiel-Bürobedarf-GmbH_Rechnung_4stamc.pdf",
+ "originale": [
+  {
+   "datei": "originale/2026/4stamc.original.xml",
+   "name": "re.xml",
+   "sha256": "70126f905bb803d70b2c69c4a825683cbb9ffae7e26d9cb2c1c20070f3ccd671",
+   "groesse": 1279
+  }
+ ],
+ "importiert_am": "2026-11-18T10:31:44Z",
+ "geaendert_am": "2026-11-18T10:31:44Z",
+ "geloescht": false,
+ "geloescht_am": null,
+ "herkunft": null,
+ "felder": {
+  "betrag": 119.0
+ },
+ "pruefen": true,
+ "faellig_erledigt": false,
+ "korr_auto": true,
+ "felder_auto": [
+  "betrag"
+ ],
+ "text": "RECHNUNG\n\nLesbare Darstellung einer elektronischen Rechnung (XML, Format UN/CEFACT CII),\nerzeugt von Babierlos-BL beim Import. Maßgeblich ist die XML-Datei,\ndie unverändert als Original im Dokumentenordner liegt.\n========================================================================\n\nRechnungsnummer:    RE-2026-0007\nRechnungsdatum:     10.02.2026\nFällig am:          10.03.2026\n\nAussteller (Verkäufer)\n  Beispiel Bürobedarf GmbH\n\nSummen\n  Gesamtbetrag:                     119,00 EUR\n  Zahlbetrag:                       119,00 EUR",
+ "format": 1
+}

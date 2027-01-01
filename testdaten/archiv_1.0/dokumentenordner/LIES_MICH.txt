@@ -1,0 +1,48 @@
+Babierlos-BL – Archivordner (Format-Version 1)
+================================================
+
+KURZ GESAGT (für das Wiederfinden ohne Programm)
+  * Am einfachsten: "Inhaltsverzeichnis.html" doppelt anklicken.
+  * Ihre Dokumente liegen im Ordner "dokumente", je Jahr ein Unterordner.
+    Dateiname: Datum_Korrespondent_Typ_Kennung.pdf - jedes PDF-Programm öffnet sie,
+    nach Namen sortiert stehen sie in zeitlicher Reihenfolge.
+  * Titel, Tags, Notiz und erkannter Text stehen in der .json-Datei gleichen
+    Namens (reiner Text, jeder Editor öffnet sie).
+  * "originale" enthält die Dateien so, wie sie importiert wurden - nur zur Sicherheit.
+  * Bitte hier nichts umbenennen oder verschieben; das Programm führt die Namen selbst.
+
+AUFBAU
+Dieser Ordner ist ein Dokumentenarchiv. Er besteht ausschließlich aus offenen
+Standardformaten und ist auch OHNE das Programm lesbar:
+
+  Inhaltsverzeichnis.html                                    Liste aller Dokumente (Browser, auch ohne Programm)
+  dokumente\<Jahr>\<Datum>_<Korrespondent>_<Typ>_<ID>.pdf   durchsuchbare PDF
+  dokumente\<Jahr>\<Datum>_<Korrespondent>_<Typ>_<ID>.json  Metadaten + erkannter Text
+  originale\<Jahr>\<ID>.original.<Endung>                   unveränderte Originaldatei
+  konfig\einstellungen.json, konfig\regeln.json             Einstellungen, Zuordnungsregeln
+  konfig\themen.json, felder.json, ansichten.json            Themenliste, eigene Felder, gespeicherte Ansichten
+  konfig\korrespondenten.json                              Namen und Kennzeichen zum Erkennen von Korrespondenten
+  konfig\archiv_id.json                                      Kennung des Archivs (ordnet die Sicherung zu)
+  versionen\<ID>\<Versions-ID>.json (+ .pdf)                 frühere Stände eines Dokuments (ab 0.14.0, nur zum Zurückholen)
+
+Die JSON-Datei ist die maßgebliche Quelle. Der Suchindex liegt NICHT hier, sondern
+lokal auf dem Rechner, und wird bei Bedarf aus diesen Dateien neu aufgebaut.
+
+In konfig\einstellungen.json steht unter "format" das Archivformat (hier 1) und unter
+"zuletzt_mit" die Programmversion, die den Ordner zuletzt geöffnet hat. Eine ältere
+Programmversion fragt vor dem Öffnen nach. Diese Datei (LIES_MICH.txt) erneuert das
+Programm beim Öffnen, wenn sie veraltet ist.
+
+Eigene Felder (z. B. Betrag, Fälligkeit) stehen in der JSON-Datei unter "felder" als {Kennung: Wert};
+Betrag/Zahl als Zahl, Datum als JJJJ-MM-TT, Ja/Nein als true/false. Die Felddefinitionen stehen in
+konfig\felder.json. "faellig_erledigt": true markiert eine Fälligkeit als erledigt (bezahlt);
+fehlt das Feld, gilt sie als offen.
+
+In der JSON-Datei steht unter "originale" je Original u. a. "name" (Dateiname), "sha256" und,
+wenn beim Import bekannt, "quell_pfad" (Pfad der Quelldatei auf dem Rechner, auf dem importiert
+wurde). Der Pfad dient nur dem Quellabgleich; er ist keine Zusicherung, dass die Datei noch existiert.
+
+Sicherung: den ganzen Ordner kopieren (z. B. auf die NAS). Dokumente im Papierkorb
+sind in der JSON-Datei mit "geloescht": true markiert und weiterhin vorhanden.
+
+Autor: Bernhard Lickert, entwickelt mit Claude (Anthropic). Nutzung auf eigene Gefahr.

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Babierlos
+Comment=Dokumentenordner fuers papierlose Buero
+Exec=/PFAD/ZUM/ORDNER/start_babierlos.sh
+Path=/PFAD/ZUM/ORDNER
+Icon=/PFAD/ZUM/ORDNER/babierlos.png
+Terminal=false
+Categories=Office;

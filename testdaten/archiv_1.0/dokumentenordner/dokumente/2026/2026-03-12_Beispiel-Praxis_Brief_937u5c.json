@@ -1,0 +1,41 @@
+{
+ "id": "937u5c",
+ "erzeugt_mit": "Babierlos-BL 1.0.0",
+ "titel": "Terminbestätigung Zahnreinigung",
+ "datum": "2026-03-12",
+ "datum_quelle": "text",
+ "korrespondent": "Beispiel Praxis",
+ "typ": "Brief",
+ "tags": [],
+ "notiz": "",
+ "quelle": "E-Mail",
+ "seiten": 1,
+ "ocr": "vorhanden",
+ "ocr_sprache": "",
+ "pdf": "dokumente/2026/2026-03-12_Beispiel-Praxis_Brief_937u5c.pdf",
+ "originale": [
+  {
+   "datei": "originale/2026/937u5c.original.eml",
+   "name": "termin.eml",
+   "sha256": "1e81786a8129abd518e27573f02d1a129fbc3f9dd25585cb8c5226bf4a48f182",
+   "groesse": 327,
+   "aus_mail": true
+  }
+ ],
+ "importiert_am": "2026-11-18T10:31:44Z",
+ "geaendert_am": "2026-11-18T10:31:44Z",
+ "geloescht": false,
+ "geloescht_am": null,
+ "herkunft": {
+  "art": "E-Mail",
+  "von": "info@beispiel.example",
+  "betreff": "Terminbestätigung Zahnreinigung",
+  "datum": "2026-03-02",
+  "mail_datei": "termin.eml"
+ },
+ "felder": {},
+ "pruefen": true,
+ "faellig_erledigt": false,
+ "text": "Von:     info@beispiel.example\nAn:      erika@mustermann.example\nDatum:   Mon, 02 Mar 2026 10:00:00 +0100\nBetreff: Terminbestätigung Zahnreinigung\n\nGuten Tag,\n\nIhr Termin ist am 12.03.2026 um 9 Uhr.\n\nBeispiel Praxis",
+ "format": 1
+}

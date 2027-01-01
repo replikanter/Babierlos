@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "id": "kjqf5z",
+ "version": "20261118-103144-0002",
+ "zeit": "2026-11-18T10:31:44Z",
+ "anlass": "Seiten",
+ "titel": "Mietvertrag Musterweg 1",
+ "angaben": {
+  "titel": "Mietvertrag Musterweg 1",
+  "datum": "2024-03-01",
+  "datum_quelle": "manuell",
+  "korrespondent": "Hausverwaltung Beispiel",
+  "typ": "Vertrag",
+  "tags": [
+   "Haus"
+  ],
+  "notiz": "Unbefristet.",
+  "pruefen": true,
+  "faellig_erledigt": false,
+  "felder": {}
+ },
+ "pdf": true,
+ "pdf_sha256": "283e2c373684f62b709c0d4cec27003101bd1d71a4bdfbcbba59f53917fa083f",
+ "seiten_angaben": {
+  "seiten": 2,
+  "ocr": "vorhanden",
+  "ocr_sprache": "",
+  "text": "Mietvertrag\nSeite 1 von 2\nVermieter: Hausverwaltung Beispiel\nMieter: Erika Mustermann\n\nMietvertrag\nSeite 2 von 2\nUnterschriften"
+ },
+ "seiten": 2
+}

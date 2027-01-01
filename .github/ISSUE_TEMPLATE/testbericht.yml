@@ -1,0 +1,22 @@
+name: Testbericht / Test report
+description: Babierlos auf einem anderen Rechner ausprobiert.
+title: "Testbericht: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Testen. **Diese Meldung ist öffentlich**, bitte keine persönlichen Angaben. Anleitung: `testpaket/TESTPLAN.md`.
+  - type: textarea
+    id: bogen
+    attributes:
+      label: Ausgefüllter Fragebogen
+      description: Inhalt von testpaket/FRAGEBOGEN.md hier einfügen.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privat
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Text und Bilder enthalten keine persönlichen Angaben.
+          required: true

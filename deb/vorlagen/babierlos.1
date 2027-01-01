@@ -1,0 +1,39 @@
+.TH BABIERLOS 1 "@DATUM@" "Babierlos @FASSUNG@" "User Commands"
+.SH NAME
+babierlos \- paperless document archive with a local browser window
+.SH SYNOPSIS
+.B babierlos
+.RI [ options ]
+.SH DESCRIPTION
+Starts Babierlos for the current user. Settings, index and log are kept in
+.IR ~/.local/share/Babierlos ;
+documents stay in the document folder you choose.
+.SH OPTIONS
+.TP
+.B \-\-archiv \fIDIR\fR
+Use this document folder.
+.TP
+.B \-\-tray
+Start without a window, icon in the system tray only.
+.TP
+.B \-\-no\-browser
+Do not open a window; print the local address.
+.TP
+.B \-\-check
+Print a system check and exit.
+.TP
+.B \-\-version
+Print the version and exit.
+.TP
+.B \-\-alte\-installation\-entfernen
+Remove an older per-user installation made by install.sh (program, virtual
+environment, menu entry). Documents and settings are kept.
+.SH FILES
+.TP
+.I /usr/share/doc/babierlos/Handbuch.html
+Manual (German);
+.I Handbuch.en.html
+is the English manual.
+.SH AUTHOR
+Bernhard Lickert, developed with Claude (Anthropic). No warranty; see
+.IR /usr/share/common-licenses/GPL\-3 .

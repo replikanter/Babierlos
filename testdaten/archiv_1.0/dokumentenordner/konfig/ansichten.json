@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "hinweis": "Gespeicherte Ansichten (Suche, Filter, Sortierung). Verwalten in der Seitenleiste unter „Ansichten“.",
+ "ansichten": [
+  {
+   "id": "d4a0386a",
+   "name": "Offene Rechnungen",
+   "q": "",
+   "f": {
+    "typ": "Rechnung"
+   },
+   "felder": [
+    {
+     "feld": "betrag",
+     "modus": "gesetzt"
+    }
+   ],
+   "sort": "feld:faelligkeit",
+   "desc": false
+  }
+ ]
+}

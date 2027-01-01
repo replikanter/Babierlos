@@ -1,0 +1,28 @@
+Babierlos – Herkunft der Testdateien in diesem Ordner
+========================================================
+
+word6_datumsfeld_poi_Bug60942.doc
+  Echte Word-6.0-Datei (nFib 101, gespeichert 1997) mit automatischem Datumsfeld (DATE, gespeicherter Wert 12/12/97).
+  Quelle: Apache POI, Testdaten "test-data/document/Bug60942.doc"
+          https://github.com/apache/poi (Stand: Commit 732120980140d5ed64b482c470e0b625cdb1ab15)
+  Lizenz: Apache License 2.0 – https://www.apache.org/licenses/LICENSE-2.0
+  Unverändert übernommen (nur umbenannt). Wird nur von den automatischen Tests gelesen, nie verändert.
+
+erechnung/  (neu in 0.8.0)
+  Echte E-Rechnungen als Testdaten für babierlos_erechnung.py. Unverändert übernommen. Werden nur von den automatischen Tests gelesen.
+  PDF-Dateien (ZUGFeRD 1.x/2.x, Factur-X):
+    Quelle: Mustang-Projekt, Testdaten der Module "library" und "validator" (dort jeweils src/test/resources)
+            https://github.com/ZUGFeRD/mustangproject (Stand: Commit 1d633ab612856527d536a709ed53bedd2a4ea98c)
+    Dateien: zugferd_invoice.pdf, EN16931_Einfach.pdf, EXTENDED_Fremdwaehrung_wdis_fx-pdfa4.pdf, MustangBeispiel20221026.pdf,
+             Facture_F20180027.pdf, validAvoir_FR_type380_BASICWL.pdf
+  XML-Dateien (XRechnung, UBL und CII mit denselben Inhalten):
+    Quelle: KoSIT, XRechnung-Testsuite, src/test/business-cases/standard
+            https://github.com/itplr-kosit/xrechnung-testsuite (Stand: Commit 1ce1dafffd035e5ce59a7ab0d3bf44ac14af16c9)
+    Dateien: 01.07a-INVOICE_ubl.xml, 01.07a-INVOICE_uncefact.xml
+  Ab 0.13.0 dazu (gleiche Quelle, Archiv xrechnung-testsuite-master, heruntergeladen 13.11.2026, Commit nicht vermerkt):
+    Dateien: 02.01a-INVOICE_ubl.xml, 02.01a-INVOICE_uncefact.xml (2 Positionen, 2 Steuersätze, eingebettete Anlage),
+             01.13a-INVOICE_ubl.xml (11 Positionen), 03.01a-INVOICE_uncefact.xml (14 Positionen, 2 Steuersätze)
+  Ab 0.13.5 dazu: 02.01a-cvd_INVOICE_uncefact.xml (Zahlbetrag über 10 Mio.), gleiche Quelle und Lizenz (Apache 2.0),
+    Ordner src/test/technical-cases/cvd des Archivs xrechnung-testsuite-master; byte-gleich geprüft am 14.11.2026, unverändert.
+  Lizenz beider Quellen: Apache License 2.0 – https://www.apache.org/licenses/LICENSE-2.0 (Text: erechnung/LICENSE-Apache-2.0.txt)
+  Urheberhinweis des Mustang-Projekts: erechnung/NOTICE-Mustangproject.txt

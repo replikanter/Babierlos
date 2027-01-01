@@ -1,0 +1,4 @@
+# Die Python-Pakete liegen absichtlich samt ihren Bibliotheken bei: Debian 13 liefert Pillow und pypdf nur in Fassungen
+# unter den Mindestständen des Programms. Die Dateien stammen unverändert aus den geprüften Wheels von pypi.org.
+babierlos: embedded-library *
+babierlos: unstripped-binary-or-object *

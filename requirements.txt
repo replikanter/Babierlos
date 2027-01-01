@@ -1,0 +1,18 @@
+# Babierlos v1.14.1 – benötigte Python-Pakete
+# Mindestversionen = Sicherheitsstand Oktober 2026 (ältere Fassungen haben bekannte Lücken beim Öffnen präparierter Dateien).
+# Pillow 13 braucht Python 3.11 oder neuer (Python 3.10 wird von Pillow seit Oktober 2026 nicht mehr unterstützt).
+# Gleiche Werte stehen im Programm (PAKET_MINDEST); start_babierlos.bat aktualisiert Pakete beim Start nur nach Zustimmung.
+Pillow>=13.0.0
+pypdfium2>=5.13.0
+pypdf>=7.3.1
+# Wurzelzertifikate fuer sichere Internetverbindungen (Ghostscript-Download, Versionspruefung).
+# Ohne sie scheitert der Download auf frischem Windows mit CERTIFICATE_VERIFY_FAILED. Mindestversion nicht gegen PyPI geprueft (Stand 31.10.2026).
+certifi>=2025.1.31
+# Symbol im Infobereich unter Linux (StatusNotifierItem über D-Bus, reines Python; unter Windows nicht gebraucht).
+jeepney>=0.8; sys_platform == "linux"
+# Zertifikat für die Handy-Übergabe (ab 1.11.0; nur dafür gebraucht, ohne das Paket bleibt die Übergabe aus, alles andere läuft).
+# Mindestversion 46.0.0: nicht gegen bekannte Lücken geprüft, getestet nur mit 50.0.2.
+cryptography>=46.0.0
+# optional: iPhone-Fotos im HEIC-Format
+# pi-heif>=0.16
+# nur zum Bauen der EXE: build_babierlos.bat installiert PyInstaller selbst in einer festgelegten Fassung.

@@ -1,0 +1,46 @@
+{
+ "id": "8wjzhm",
+ "erzeugt_mit": "Babierlos-BL 1.0.0",
+ "titel": "Stromrechnung November 2025",
+ "datum": "2025-11-14",
+ "datum_quelle": "text",
+ "korrespondent": "Stadtwerke Beispielstadt",
+ "typ": "Rechnung",
+ "tags": [
+  "Strom",
+  "Haus"
+ ],
+ "notiz": "Abschlag November; Muster-Kundennummer 0000-0000. Bezahlt per Dauerauftrag.",
+ "quelle": "Datei",
+ "seiten": 1,
+ "ocr": "vorhanden",
+ "ocr_sprache": "",
+ "pdf": "dokumente/2025/2025-11-14_Stadtwerke-Beispielstadt_Rechnung_8wjzhm.pdf",
+ "originale": [
+  {
+   "datei": "originale/2025/8wjzhm.original.pdf",
+   "name": "strom.pdf",
+   "sha256": "9e744d0fc47406e3f169146e471ccb5f0d57091280c5f71b3e78939b9ee20593",
+   "groesse": 785
+  }
+ ],
+ "importiert_am": "2026-11-18T10:31:44Z",
+ "geaendert_am": "2026-11-18T10:31:44Z",
+ "geloescht": false,
+ "geloescht_am": null,
+ "herkunft": null,
+ "felder": {
+  "betrag": 84.3,
+  "faelligkeit": "2025-12-05",
+  "bezahlt": true,
+  "ablageort": "Ordner Strom",
+  "menge": 312
+ },
+ "pruefen": true,
+ "faellig_erledigt": false,
+ "regeln_treffer": [
+  "Stadtwerke"
+ ],
+ "text": "Stadtwerke Beispielstadt\nRechnung Nr. 2025-1114 vom 14.11.2025\nGesamtbetrag 84,30 EUR\nZahlbar bis 05.12.2025\nMusterweg 1, 12345 Beispielstadt",
+ "format": 1
+}

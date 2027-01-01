@@ -1,0 +1,457 @@
+{
+  "ansichten": [
+    {
+      "desc": false,
+      "f": {
+        "typ": "Rechnung"
+      },
+      "felder": [
+        {
+          "feld": "betrag",
+          "modus": "gesetzt"
+        }
+      ],
+      "id": "d4a0386a",
+      "name": "Offene Rechnungen",
+      "q": "",
+      "sort": "feld:faelligkeit"
+    }
+  ],
+  "dateien": {
+    "LIES_MICH.txt": "1bdc5ae9415530b235c4cc8518765fe8cdfa150b0a592da6ca283e7fb1c89221",
+    "dokumente/2020/zs4sac.geloescht.json": "fc8ab7807ac5204d935a3b4dca51ea52e9cb77e9e5f7dacc3c513abd9858efa9",
+    "dokumente/2024/2024-03-01_Hausverwaltung-Beispiel-GmbH_Vertrag_kjqf5z.json": "6d4f872894cce9e86652573cabd1a40703e60493651a6486f4f14162d5412977",
+    "dokumente/2024/2024-03-01_Hausverwaltung-Beispiel-GmbH_Vertrag_kjqf5z.pdf": "a4fac230a7d3f632f67669e9700a62529f1b2c24e2a9bb3b7e7226a0a8fab0e1",
+    "dokumente/2025/2025-11-14_Stadtwerke-Beispielstadt_Rechnung_8wjzhm.json": "e24a15f77cbb16d679af5633182c949e877e5c815b799d4ca22a73281c13c7f8",
+    "dokumente/2025/2025-11-14_Stadtwerke-Beispielstadt_Rechnung_8wjzhm.pdf": "9e744d0fc47406e3f169146e471ccb5f0d57091280c5f71b3e78939b9ee20593",
+    "dokumente/2026/2026-01-05_Musterladen_Beleg_f82u8q.json": "302d9f90dafd0a7e39ca58027b86d3f6995bdda188b819b66b19d0025bf2f492",
+    "dokumente/2026/2026-01-05_Musterladen_Beleg_f82u8q.pdf": "c7dee8873faf7f8b0a0863f81611656135ac1e8fc4d8c510126bb8ee99db48cf",
+    "dokumente/2026/2026-02-02_Hausverwaltung-Beispiel-GmbH_Brief_yezbb4.json": "6cc5d8d470466752890865549b863149bf9119726032b4521d67241dcd1a4964",
+    "dokumente/2026/2026-02-02_Hausverwaltung-Beispiel-GmbH_Brief_yezbb4.pdf": "c5d220a229347043bf893e9c26897ca362058a553017d89a6d4581bc3d7a993e",
+    "dokumente/2026/2026-02-10_Beispiel-Bürobedarf-GmbH_Rechnung_4stamc.json": "a23f0a4fb5327f3b7e6fdd86b8894233e0c4d9e20a415cb3b380ae8ce9b5b370",
+    "dokumente/2026/2026-02-10_Beispiel-Bürobedarf-GmbH_Rechnung_4stamc.pdf": "2abc057894bd1de37e0446f58d989be71d6b3e4fe7eb1693fe5bdf33226eedaa",
+    "dokumente/2026/2026-03-12_Beispiel-Praxis_Brief_937u5c.json": "a9af039a0bf0dac900636dc0a8da4f5335d39485dc40f2886e70089394f21f03",
+    "dokumente/2026/2026-03-12_Beispiel-Praxis_Brief_937u5c.pdf": "e705371081cc17cb5c30e61e816a8e908460997b4555ba8058d03646377634fc",
+    "konfig/ansichten.json": "9295a49b628b40ca2634ef7898870a308f5df489ffa7bde43236da100cddc2c8",
+    "konfig/einstellungen.json": "9140bc5995f546e507b7e454f08cb5bd7cfc1147d3bd6858df0a8a7355b20929",
+    "konfig/felder.json": "9c7fe5eec50aa1c9dec6d0f619e77014a11e7293328f3adb74658bdec75f4283",
+    "konfig/korrespondenten.json": "0cb5cdaa4d40a70a17f9c3e25524c56b343050d582dda7a7a262ae46779722fe",
+    "konfig/regeln.json": "f6dc069f0f67529f8e644c80b5a925fccc430b68ff8dc761ebec559c8ec74c10",
+    "konfig/themen.json": "a998b5d9bcf3a27e06c8c67de33c9056426c926b4b7d8f73bc882943a4b91681",
+    "originale/2025/8wjzhm.original.pdf": "9e744d0fc47406e3f169146e471ccb5f0d57091280c5f71b3e78939b9ee20593",
+    "originale/2026/4stamc.original.xml": "70126f905bb803d70b2c69c4a825683cbb9ffae7e26d9cb2c1c20070f3ccd671",
+    "originale/2026/937u5c.original.eml": "1e81786a8129abd518e27573f02d1a129fbc3f9dd25585cb8c5226bf4a48f182",
+    "originale/2026/f82u8q.original.png": "ed782f8cb2af1605332f594c1207e60a9a6bbfca58cfc9a1657be7412d82f074",
+    "originale/2026/kjqf5z.original.pdf": "283e2c373684f62b709c0d4cec27003101bd1d71a4bdfbcbba59f53917fa083f",
+    "originale/2026/yezbb4.original.pdf": "c5d220a229347043bf893e9c26897ca362058a553017d89a6d4581bc3d7a993e",
+    "versionen/8wjzhm/20261118-103144-0000.json": "ca7c53c7abc9cfed4d36095bf4aac19c75dbf6f73fc5905a295c60197642c15c",
+    "versionen/kjqf5z/20261118-103144-0000.json": "b8bcd292c8aaa9c7e73a460d48774f08b7668e3eb4048026e81e5c9d428a9622",
+    "versionen/kjqf5z/20261118-103144-0001.json": "4e8b5c6a6a7b79967739cffbe0577fcd80c59939510aa4bbbf5b4af29208e530",
+    "versionen/kjqf5z/20261118-103144-0002.json": "8d66876721bac9b59c1d964283738db82fe1a85b37509ec0aacba98242a880d4",
+    "versionen/kjqf5z/20261118-103144-0002.pdf": "283e2c373684f62b709c0d4cec27003101bd1d71a4bdfbcbba59f53917fa083f",
+    "versionen/kjqf5z/20261118-103144-0003.json": "05ec1147c71df52f82c7b87130d3bbe3795ec32c323b893b18c4eff880d361b6"
+  },
+  "dokumente": {
+    "4stamc": {
+      "datum": "2026-02-10",
+      "datum_quelle": "erechnung",
+      "erzeugt_mit": "Babierlos-BL 1.0.0",
+      "faellig_erledigt": false,
+      "felder": {
+        "betrag": 119.0
+      },
+      "felder_auto": [
+        "betrag"
+      ],
+      "format": 1,
+      "geaendert_am": "2026-11-18T10:31:44Z",
+      "geloescht": false,
+      "geloescht_am": null,
+      "herkunft": null,
+      "id": "4stamc",
+      "importiert_am": "2026-11-18T10:31:44Z",
+      "korr_auto": true,
+      "korrespondent": "Beispiel Bürobedarf GmbH",
+      "notiz": "",
+      "ocr": "vorhanden",
+      "ocr_sprache": "",
+      "originale": [
+        {
+          "datei": "originale/2026/4stamc.original.xml",
+          "groesse": 1279,
+          "name": "re.xml",
+          "sha256": "70126f905bb803d70b2c69c4a825683cbb9ffae7e26d9cb2c1c20070f3ccd671"
+        }
+      ],
+      "pdf": "dokumente/2026/2026-02-10_Beispiel-Bürobedarf-GmbH_Rechnung_4stamc.pdf",
+      "pruefen": true,
+      "quelle": "Datei",
+      "seiten": 1,
+      "tags": [
+        "Steuer"
+      ],
+      "text": "RECHNUNG\n\nLesbare Darstellung einer elektronischen Rechnung (XML, Format UN/CEFACT CII),\nerzeugt von Babierlos-BL beim Import. Maßgeblich ist die XML-Datei,\ndie unverändert als Original im Dokumentenordner liegt.\n========================================================================\n\nRechnungsnummer:    RE-2026-0007\nRechnungsdatum:     10.02.2026\nFällig am:          10.03.2026\n\nAussteller (Verkäufer)\n  Beispiel Bürobedarf GmbH\n\nSummen\n  Gesamtbetrag:                     119,00 EUR\n  Zahlbetrag:                       119,00 EUR",
+      "titel": "Rechnung RE-2026-0007 – Beispiel Bürobedarf GmbH",
+      "typ": "Rechnung"
+    },
+    "8wjzhm": {
+      "datum": "2025-11-14",
+      "datum_quelle": "text",
+      "erzeugt_mit": "Babierlos-BL 1.0.0",
+      "faellig_erledigt": false,
+      "felder": {
+        "ablageort": "Ordner Strom",
+        "betrag": 84.3,
+        "bezahlt": true,
+        "faelligkeit": "2025-12-05",
+        "menge": 312
+      },
+      "format": 1,
+      "geaendert_am": "2026-11-18T10:31:44Z",
+      "geloescht": false,
+      "geloescht_am": null,
+      "herkunft": null,
+      "id": "8wjzhm",
+      "importiert_am": "2026-11-18T10:31:44Z",
+      "korrespondent": "Stadtwerke Beispielstadt",
+      "notiz": "Abschlag November; Muster-Kundennummer 0000-0000. Bezahlt per Dauerauftrag.",
+      "ocr": "vorhanden",
+      "ocr_sprache": "",
+      "originale": [
+        {
+          "datei": "originale/2025/8wjzhm.original.pdf",
+          "groesse": 785,
+          "name": "strom.pdf",
+          "sha256": "9e744d0fc47406e3f169146e471ccb5f0d57091280c5f71b3e78939b9ee20593"
+        }
+      ],
+      "pdf": "dokumente/2025/2025-11-14_Stadtwerke-Beispielstadt_Rechnung_8wjzhm.pdf",
+      "pruefen": true,
+      "quelle": "Datei",
+      "regeln_treffer": [
+        "Stadtwerke"
+      ],
+      "seiten": 1,
+      "tags": [
+        "Strom",
+        "Haus"
+      ],
+      "text": "Stadtwerke Beispielstadt\nRechnung Nr. 2025-1114 vom 14.11.2025\nGesamtbetrag 84,30 EUR\nZahlbar bis 05.12.2025\nMusterweg 1, 12345 Beispielstadt",
+      "titel": "Stromrechnung November 2025",
+      "typ": "Rechnung"
+    },
+    "937u5c": {
+      "datum": "2026-03-12",
+      "datum_quelle": "text",
+      "erzeugt_mit": "Babierlos-BL 1.0.0",
+      "faellig_erledigt": false,
+      "felder": {},
+      "format": 1,
+      "geaendert_am": "2026-11-18T10:31:44Z",
+      "geloescht": false,
+      "geloescht_am": null,
+      "herkunft": {
+        "art": "E-Mail",
+        "betreff": "Terminbestätigung Zahnreinigung",
+        "datum": "2026-03-02",
+        "mail_datei": "termin.eml",
+        "von": "info@beispiel.example"
+      },
+      "id": "937u5c",
+      "importiert_am": "2026-11-18T10:31:44Z",
+      "korrespondent": "Beispiel Praxis",
+      "notiz": "",
+      "ocr": "vorhanden",
+      "ocr_sprache": "",
+      "originale": [
+        {
+          "aus_mail": true,
+          "datei": "originale/2026/937u5c.original.eml",
+          "groesse": 327,
+          "name": "termin.eml",
+          "sha256": "1e81786a8129abd518e27573f02d1a129fbc3f9dd25585cb8c5226bf4a48f182"
+        }
+      ],
+      "pdf": "dokumente/2026/2026-03-12_Beispiel-Praxis_Brief_937u5c.pdf",
+      "pruefen": true,
+      "quelle": "E-Mail",
+      "seiten": 1,
+      "tags": [],
+      "text": "Von:     info@beispiel.example\nAn:      erika@mustermann.example\nDatum:   Mon, 02 Mar 2026 10:00:00 +0100\nBetreff: Terminbestätigung Zahnreinigung\n\nGuten Tag,\n\nIhr Termin ist am 12.03.2026 um 9 Uhr.\n\nBeispiel Praxis",
+      "titel": "Terminbestätigung Zahnreinigung",
+      "typ": "Brief"
+    },
+    "f82u8q": {
+      "datum": "2026-01-05",
+      "datum_quelle": "manuell",
+      "erzeugt_mit": "Babierlos-BL 1.0.0",
+      "faellig_erledigt": false,
+      "felder": {},
+      "format": 1,
+      "geaendert_am": "2026-11-18T10:31:44Z",
+      "geloescht": false,
+      "geloescht_am": null,
+      "herkunft": null,
+      "id": "f82u8q",
+      "importiert_am": "2026-11-18T10:31:44Z",
+      "korrespondent": "Musterladen",
+      "notiz": "",
+      "ocr": "fehlt",
+      "ocr_sprache": "",
+      "originale": [
+        {
+          "datei": "originale/2026/f82u8q.original.png",
+          "groesse": 15700,
+          "name": "bon.png",
+          "sha256": "ed782f8cb2af1605332f594c1207e60a9a6bbfca58cfc9a1657be7412d82f074"
+        }
+      ],
+      "pdf": "dokumente/2026/2026-01-05_Musterladen_Beleg_f82u8q.pdf",
+      "pruefen": true,
+      "quelle": "Foto",
+      "seiten": 1,
+      "tags": [
+        "Steuer"
+      ],
+      "text": "",
+      "titel": "Kassenbon Musterladen",
+      "typ": "Beleg"
+    },
+    "kjqf5z": {
+      "datum": "2024-03-01",
+      "datum_quelle": "manuell",
+      "erzeugt_mit": "Babierlos-BL 1.0.0",
+      "faellig_erledigt": false,
+      "felder": {},
+      "format": 1,
+      "geaendert_am": "2026-11-18T10:31:44Z",
+      "geloescht": false,
+      "geloescht_am": null,
+      "herkunft": null,
+      "id": "kjqf5z",
+      "importiert_am": "2026-11-18T10:31:44Z",
+      "korrespondent": "Hausverwaltung Beispiel GmbH",
+      "notiz": "Unbefristet.",
+      "ocr": "vorhanden",
+      "ocr_sprache": "",
+      "originale": [
+        {
+          "datei": "originale/2026/kjqf5z.original.pdf",
+          "groesse": 1039,
+          "name": "miete.pdf",
+          "sha256": "283e2c373684f62b709c0d4cec27003101bd1d71a4bdfbcbba59f53917fa083f"
+        }
+      ],
+      "pdf": "dokumente/2024/2024-03-01_Hausverwaltung-Beispiel-GmbH_Vertrag_kjqf5z.pdf",
+      "pruefen": true,
+      "quelle": "Datei",
+      "seiten": 2,
+      "seiten_natur": 2,
+      "seitendrehung": {
+        "0": 90
+      },
+      "seitenfolge": [
+        1,
+        0
+      ],
+      "tags": [
+        "Haus",
+        "Steuer"
+      ],
+      "text": "Mietvertrag\nSeite 1 von 2\nVermieter: Hausverwaltung Beispiel\nMieter: Erika Mustermann\n\nMietvertrag\nSeite 2 von 2\nUnterschriften",
+      "titel": "Mietvertrag Musterweg 1",
+      "typ": "Vertrag"
+    },
+    "yezbb4": {
+      "datum": "2026-02-02",
+      "datum_quelle": "text",
+      "erzeugt_mit": "Babierlos-BL 1.0.0",
+      "faellig_erledigt": false,
+      "felder": {},
+      "format": 1,
+      "geaendert_am": "2026-11-18T10:31:44Z",
+      "geloescht": true,
+      "geloescht_am": "2026-11-18T10:31:44Z",
+      "herkunft": null,
+      "id": "yezbb4",
+      "importiert_am": "2026-11-18T10:31:44Z",
+      "korrespondent": "Hausverwaltung Beispiel GmbH",
+      "notiz": "",
+      "ocr": "vorhanden",
+      "ocr_sprache": "",
+      "originale": [
+        {
+          "datei": "originale/2026/yezbb4.original.pdf",
+          "groesse": 702,
+          "name": "brief.pdf",
+          "sha256": "c5d220a229347043bf893e9c26897ca362058a553017d89a6d4581bc3d7a993e"
+        }
+      ],
+      "pdf": "dokumente/2026/2026-02-02_Hausverwaltung-Beispiel-GmbH_Brief_yezbb4.pdf",
+      "pruefen": true,
+      "quelle": "Datei",
+      "seiten": 1,
+      "tags": [],
+      "text": "Brief an die Hausverwaltung\nvom 02.02.2026\nBitte um Reparatur der Heizung.",
+      "titel": "Brief Heizung",
+      "typ": "Brief"
+    }
+  },
+  "erzeugt_mit": "1.0.0",
+  "felder": [
+    {
+      "art": "betrag",
+      "id": "betrag",
+      "name": "Betrag"
+    },
+    {
+      "art": "datum",
+      "id": "faelligkeit",
+      "name": "Fälligkeit"
+    },
+    {
+      "art": "ja_nein",
+      "id": "bezahlt",
+      "name": "Bezahlt"
+    },
+    {
+      "art": "text",
+      "id": "ablageort",
+      "name": "Ablageort"
+    },
+    {
+      "art": "zahl",
+      "id": "menge",
+      "name": "Menge"
+    }
+  ],
+  "format": "babierlos-archiv-muster",
+  "ids_aktiv": [
+    "4stamc",
+    "8wjzhm",
+    "937u5c",
+    "f82u8q",
+    "kjqf5z"
+  ],
+  "ids_papierkorb": [
+    "yezbb4"
+  ],
+  "korrespondenten": {
+    "format": 1,
+    "hinweis": "Kennzeichen je Korrespondent (zusätzlich zum Namen) für die automatische Erkennung beim Import. Bearbeiten unter Verwalten → Korrespondent-Erkennung.",
+    "korrespondenten": [
+      {
+        "kennzeichen": [
+          "stadtwerke-beispielstadt.example"
+        ],
+        "name": "Stadtwerke Beispielstadt",
+        "nie_automatisch": false
+      }
+    ]
+  },
+  "loeschmarken": [
+    "zs4sac.geloescht.json"
+  ],
+  "regeln": {
+    "format": 1,
+    "hinweis": "Regeln werden beim Import auf den erkannten Text (und den Dateinamen) angewandt. Korrespondent und Typ: die erste passende Regel gewinnt; Tags aller passenden Regeln werden hinzugefügt. Suchbegriffe passen am Wortanfang, Groß-/Kleinschreibung und Umlaute spielen keine Rolle.",
+    "regeln": [
+      {
+        "korrespondent": "Stadtwerke Beispielstadt",
+        "name": "Stadtwerke",
+        "suchbegriffe": [
+          "stadtwerke beispielstadt"
+        ],
+        "tags": [
+          "Strom"
+        ],
+        "typ": "Rechnung"
+      }
+    ]
+  },
+  "themen": [
+    "Haus",
+    "Strom",
+    "Steuer"
+  ],
+  "version": 1,
+  "versionen": {
+    "4stamc": [],
+    "8wjzhm": [
+      {
+        "anlass": "Notiz",
+        "datum": "2025-11-14",
+        "id": "20261118-103144-0000",
+        "korrespondent": "Stadtwerke Beispielstadt",
+        "pdf": false,
+        "seiten": null,
+        "tags": [
+          "Strom",
+          "Haus"
+        ],
+        "titel": "Stromrechnung November 2025",
+        "typ": "Rechnung",
+        "zeit": "2026-11-18T10:31:44Z"
+      }
+    ],
+    "937u5c": [],
+    "f82u8q": [],
+    "kjqf5z": [
+      {
+        "anlass": "Angaben geändert",
+        "datum": "2024-03-01",
+        "id": "20261118-103144-0003",
+        "korrespondent": "Hausverwaltung Beispiel",
+        "pdf": false,
+        "seiten": null,
+        "tags": [
+          "Haus"
+        ],
+        "titel": "Mietvertrag Musterweg 1",
+        "typ": "Vertrag",
+        "zeit": "2026-11-18T10:31:44Z"
+      },
+      {
+        "anlass": "Seiten",
+        "datum": "2024-03-01",
+        "id": "20261118-103144-0002",
+        "korrespondent": "Hausverwaltung Beispiel",
+        "pdf": true,
+        "seiten": 2,
+        "tags": [
+          "Haus"
+        ],
+        "titel": "Mietvertrag Musterweg 1",
+        "typ": "Vertrag",
+        "zeit": "2026-11-18T10:31:44Z"
+      },
+      {
+        "anlass": "Angaben ergänzt",
+        "datum": "2024-03-01",
+        "id": "20261118-103144-0001",
+        "korrespondent": "Hausverwaltung Beispiel",
+        "pdf": false,
+        "seiten": null,
+        "tags": [
+          "Haus"
+        ],
+        "titel": "Mietvertrag",
+        "typ": "Vertrag",
+        "zeit": "2026-11-18T10:31:44Z"
+      },
+      {
+        "anlass": "Angaben",
+        "datum": "2026-11-18",
+        "id": "20261118-103144-0000",
+        "korrespondent": "",
+        "pdf": false,
+        "seiten": null,
+        "tags": [],
+        "titel": "miete",
+        "typ": "",
+        "zeit": "2026-11-18T10:31:44Z"
+      }
+    ],
+    "yezbb4": []
+  }
+}

@@ -1,0 +1,69 @@
+Babierlos unter Linux (ab Version 1.4.0)
+==================================
+STAND: neu in 1.4.0, nur begrenzt geprüft. Geprüft vom Autor auf einem Rechner mit Debian 13 und KDE Plasma (Wayland): Installer, Start, Symbol im
+Infobereich, Fenster nach vorn, Scannen im Netz (auch IPv6), E-Mail-Import (zuletzt mit Version 1.7.2), Vom Handy übergeben (1.11.0, Update mit install.sh). Andere Systeme (Ubuntu, GNOME, X11) nicht geprüft.
+Die EXE gibt es nur für Windows.
+
+Debian 13 (64 Bit): Paket .deb (ab 1.12.0, empfohlen)
+  Datei babierlos_….deb doppelklicken, „Installieren“ wählen; oder:  sudo apt install ./babierlos_….deb
+  Start aus dem Anwendungsmenü. Eine Installation durch install.sh wird beim ersten Start auf Wunsch abgelöst (Ablösen / Alte behalten /
+  Später; nachholen mit  babierlos --alte-installation-entfernen). Dokumente und Einstellungen bleiben.
+  Entfernen: zuerst in Babierlos „Beim Anmelden starten“ abwählen, Programm beenden, dann  sudo apt remove babierlos
+  Unter KDE kann ein alter Menüeintrag bis zur Neuanmeldung sichtbar bleiben.
+  Die folgenden Abschnitte gelten für die ZIP-Fassung.
+
+Nach dem Entpacken (einmal, im Ordner)
+  chmod +x install.sh start_babierlos.sh
+  Manche Entpackprogramme verwerfen das Ausführrecht; ohne es meldet die Shell „Keine Berechtigung“. Das ./ vor dem Namen ist nötig.
+
+Installer für Debian/Ubuntu mit KDE (empfohlen)
+  ./install.sh   (nicht als root; Hilfe: ./install.sh --hilfe, Probelauf ohne Änderung: --trocken,
+  entfernen: --deinstallieren). Er fragt vorher, installiert die Zusatzprogramme über den Paketmanager
+  (Passwortabfrage des Systems), legt das Programm nach ~/.local/share/Babierlos, richtet eine eigene
+  Python-Umgebung und einen Menüeintrag ein. Ihre Dokumente berührt er nie.
+
+Umstieg von Babierlos-BL (1.8.1 und älter)
+  Der alte Menüeintrag „Babierlos-BL“ und der Ordner ~/.local/share/Babierlos-BL bleiben nach dem Umstieg bestehen und starten weiter
+  die alte Version. Erst sichern: in der alten Fassung unter Einstellungen Dokumentenordner, Programmpfade und Scanner notieren,
+  die Einstellungen exportieren („Einstellungen übertragen“), den Dokumentenordner bei Bedarf vorübergehend kopieren.
+  Dann im Ordner der alten Fassung ./install.sh --deinstallieren starten (entfernt Programm, Menüeintrag und Autostart der alten
+  Fassung; die Frage nach den alten Einstellungen mit „Nein“ beantworten, bis die Sicherung steht). Der Dokumentenordner bleibt unberührt.
+
+Start ohne Installer
+  1. ZIP in einen festen Ordner entpacken, chmod wie oben.
+  2. Im Ordner:  ./start_babierlos.sh
+  Das Skript sucht Python ab 3.11. Fehlen Pakete, fragt es, ob es sie in eine eigene Umgebung
+  unter ~/.local/share/Babierlos/venv installieren darf (Quelle: pypi.org, kein sudo).
+  Die Oberfläche öffnet sich in Ihrem Browser (Chromium bzw. Chrome bevorzugt).
+
+Zusatzprogramme (Paketmanager, z. B. Debian/Ubuntu)
+  sudo apt install tesseract-ocr tesseract-ocr-deu chromium libreoffice ghostscript xdg-utils
+  - Tesseract (Texterkennung) ab Version 5 empfohlen, Sprachpaket "deu" für deutsche Dokumente.
+  - Chromium: Fenster ohne Tabs und Adressleiste (wie unter Windows). Ohne Chromium öffnet sich ein normales Firefox-Fenster.
+  - LibreOffice: nur für Word-/Office-Dateien. Ghostscript: nur für PDF/A.
+  - Ghostscript unter Debian 13 oder neuer: Das Programm fragt die Paketquellen, ob ein neueres Paket bereitsteht (Debian liefert
+    Sicherheitskorrekturen ohne neue Versionsnummer). Ist das Paket aktuell, gilt Ghostscript als sicher genug; sonst
+    "sudo apt update && sudo apt upgrade". Auf anderen Systemen gilt die Versionsnummer (mindestens 10.08.0).
+
+Menüeintrag (optional)
+  Babierlos.desktop.vorlage kopieren nach ~/.local/share/applications/Babierlos.desktop
+  und /PFAD/ZUM/ORDNER durch Ihren Ordner ersetzen.
+
+Was unter Linux fehlt
+  - Symbol im Infobereich (Tray): Unter KDE Plasma gibt es das Symbol mit Menü (Öffnen, Handbuch, Beenden) und
+    Benachrichtigungen; es braucht das Paket jeepney (install.sh bzw. requirements.txt installieren es). Fehlt es oder gibt
+    es keinen Infobereich, öffnet sich beim Anmelden das Fenster. "Beim Anmelden starten" ist ein Autostart-Eintrag der Sitzung.
+  - Scanner: Der Knopf "Scannen" ist immer sichtbar; bis zur Einrichtung ist er hervorgehoben.
+  - Scannen über die verschlüsselte Verbindung: unter Linux noch nicht geprüft. (E-Mail-Import: geprüft mit 1.7.2.)
+  - Ubuntu: Chromium kommt dort aus dem Snap-Paket; das eigene Profil (Ordner browser-profil) ist dort nicht geprüft.
+
+Übersetzungsleiste (ab 1.7.1)
+  Das Programmfenster verbietet die Übersetzung durch Chromium. Bis 1.7.0 konnte sie erscheinen; wer sie benutzt hat, sah „Babyless BL“,
+  und das Programm fand sein Fenster nicht mehr. Abhilfe in 1.7.0: in der Leiste „German“ wählen, im Fenster chrome://settings/languages
+  „Seiten übersetzen“ ausschalten.
+
+Eigenes Browserprofil
+  Mit Chromium nutzt das Programmfenster ein eigenes Profil unter ~/.local/share/Babierlos/browser-profil.
+  Lesezeichen und Benachrichtigungen Ihres normalen Chromium erscheinen dort nicht.
+
+Lizenz: GPL-3.0-or-later (Text in der Datei LICENSE).

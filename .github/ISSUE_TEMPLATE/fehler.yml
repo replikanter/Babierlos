@@ -1,0 +1,52 @@
+name: Fehler melden / Bug report
+description: Etwas funktioniert nicht wie beschrieben.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Diese Meldung ist öffentlich.** Bitte keine echten Dokumente, Namen oder Adressen. Auch den Benutzernamen in Pfaden schwärzen.
+        Freizeitprojekt: Eine Antwortzeit ist nicht zugesagt. English is fine, too.
+  - type: input
+    id: version
+    attributes:
+      label: Version von Babierlos
+      description: Steht im Programm unter Hilfe → Über Babierlos.
+      placeholder: 1.14.1
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: Wie gestartet?
+      options:
+        - Windows, EXE
+        - Windows, start_babierlos.bat
+        - Debian-Paket (.deb)
+        - Linux, install.sh
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Betriebssystem
+      placeholder: Windows 11 Home 25H2, Debian 13 mit KDE
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Was haben Sie getan, was ist passiert?
+      description: Schritt für Schritt, Meldungen bitte wörtlich.
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was hätten Sie erwartet?
+  - type: checkboxes
+    id: privat
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Text und Bilder enthalten keine persönlichen Angaben.
+          required: true

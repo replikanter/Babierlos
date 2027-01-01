@@ -1,0 +1,45 @@
+{
+ "id": "kjqf5z",
+ "erzeugt_mit": "Babierlos-BL 1.0.0",
+ "titel": "Mietvertrag Musterweg 1",
+ "datum": "2024-03-01",
+ "datum_quelle": "manuell",
+ "korrespondent": "Hausverwaltung Beispiel GmbH",
+ "typ": "Vertrag",
+ "tags": [
+  "Haus",
+  "Steuer"
+ ],
+ "notiz": "Unbefristet.",
+ "quelle": "Datei",
+ "seiten": 2,
+ "ocr": "vorhanden",
+ "ocr_sprache": "",
+ "pdf": "dokumente/2024/2024-03-01_Hausverwaltung-Beispiel-GmbH_Vertrag_kjqf5z.pdf",
+ "originale": [
+  {
+   "datei": "originale/2026/kjqf5z.original.pdf",
+   "name": "miete.pdf",
+   "sha256": "283e2c373684f62b709c0d4cec27003101bd1d71a4bdfbcbba59f53917fa083f",
+   "groesse": 1039
+  }
+ ],
+ "importiert_am": "2026-11-18T10:31:44Z",
+ "geaendert_am": "2026-11-18T10:31:44Z",
+ "geloescht": false,
+ "geloescht_am": null,
+ "herkunft": null,
+ "felder": {},
+ "pruefen": true,
+ "faellig_erledigt": false,
+ "text": "Mietvertrag\nSeite 1 von 2\nVermieter: Hausverwaltung Beispiel\nMieter: Erika Mustermann\n\nMietvertrag\nSeite 2 von 2\nUnterschriften",
+ "format": 1,
+ "seitenfolge": [
+  1,
+  0
+ ],
+ "seiten_natur": 2,
+ "seitendrehung": {
+  "0": 90
+ }
+}

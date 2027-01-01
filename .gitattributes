@@ -1,0 +1,6 @@
+# Dateien bytegenau ablegen und ausliefern: .bat braucht CRLF, install.sh braucht LF, Testdaten haben Prüfsummen.
+* -text
+# Nur für die Sprachstatistik von GitHub
+*.html linguist-documentation
+testdaten/** linguist-vendored
+codepruefer_geprueft.json linguist-generated

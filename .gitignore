@@ -1,0 +1,22 @@
+# Babierlos – Dateien, die nicht ins Repository gehören (ab 1.8.1)
+__pycache__/
+*.pyc
+EXE/
+build/
+dist/
+work/
+# Arbeitsdateien des Autors
+PROJEKTSTAND.md
+Session-Log.md
+Testergebnisse/
+Archiv/
+_zu_loeschen/
+Handbuch_EN_Arbeit/
+Planung_GoBD/
+# lokale Daten und Protokolle
+*.log
+# Auslieferungen gehören in die Releases, nicht ins Repository
+*.zip
+*.deb
+*.exe
+.venv/

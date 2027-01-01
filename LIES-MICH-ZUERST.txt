@@ -1,0 +1,57 @@
+﻿LIES MICH ZUERST - Babierlos 1.14.1
+==========================================
+
+Das Programm startet nicht, oder Windows zeigt eine Warnung? Hier steht der Weg.
+
+Die EXE-Dateien dieser Programme sind nicht digital signiert. Eine Signatur bekommt man nur von einer anerkannten Stelle nach einer Prüfung und zu bestimmten Bedingungen; für diese Fassung gibt es keine.
+Windows 11 reagiert darauf je nach Einstellung verschieden. Suchen Sie unten die
+Meldung, die Sie sehen.
+
+1) "Der Computer wurde durch Windows geschützt"  (SmartScreen)
+   Klicken Sie auf "Weitere Informationen", dann auf "Trotzdem ausführen".
+   Die Meldung erscheint danach nicht noch einmal.
+
+2) "Smart App Control hat eine App blockiert, die möglicherweise unsicher ist"
+   Hier gibt es nur "OK" und "Apps aus dem Store beziehen". Eine Schaltfläche
+   zum Freigeben fehlt, die EXE lässt sich so nicht starten. Smart App Control
+   entscheidet selbst, ob ein unsigniertes Programm läuft. Bei ähnlichen
+   Programmen kann das Ergebnis verschieden ausfallen.
+
+   Weg A: Mit der Startdatei starten
+     Doppelklick auf  start_babierlos.bat  in diesem Ordner.
+     Die Startdatei sucht Python. Fehlt es, erklärt sie, was sie tun würde,
+     und lädt es erst nach Ihrem "J" von python.org. Fehlende Zusatzpakete
+     installiert sie ebenfalls nur nach Ihrem "J".
+     Wenn Python da ist, starten Sie künftig ohne Fenster mit
+     start_babierlos.pyw.
+     Hinweis: Dieser Weg klappt NICHT, wenn Smart App Control eingeschaltet
+     ist. Es blockiert dann auch Teile von Python und der Zusatzpakete
+     (getestet am 06.12.2026: pdfium.dll und _rust.pyd). Python meldet
+     "Ungültiges Bild", das Programm startet nicht.
+
+   Weg B (letzter Ausweg): Smart App Control ausschalten
+     Solange Smart App Control eingeschaltet ist, läuft Babierlos derzeit
+     weder als EXE noch über die Startdatei. Ob Sie es später wieder
+     einschalten können, hängt von Ihrer Windows-Fassung ab (bei neueren
+     geht es, bei älteren nur mit einer Neuinstallation von Windows). Solange
+     es aus ist, sinkt der Schutz Ihres Rechners.
+     Start > Windows-Sicherheit > App- & Browsersteuerung >
+     Einstellungen für Smart App Control > Aus
+
+3) Das Virenprogramm meldet einen Trojaner
+   Mit PyInstaller erstellte Programme lösen oft einen Fehlalarm aus. So
+   überzeugen Sie sich, dass die Datei unverändert ist:
+   - Am einfachsten auf der Download-Seite von replikant.net: Dort gibt es das
+     Feld "Datei prüfen". Sie wählen Ihre ZIP aus, die Seite vergleicht sie.
+   - Oder in Windows (ohne Programm): Öffnen Sie den Ordner der ZIP-Datei.
+     Klicken Sie mit der rechten Maustaste auf eine leere Stelle, wählen Sie
+     "Im Terminal öffnen", tippen Sie  Get-FileHash *.zip  und drücken Sie
+     Enter. Vergleichen Sie die
+     lange Zeichenfolge unter "Hash" mit der Prüfsumme (SHA-256) auf der
+     Download-Seite. Gleich: unverändert.
+
+Ausführliche Anleitung: Handbuch.html, Abschnitt "Das Programm startet nicht?"
+Autor: Bernhard Lickert, entwickelt mit Claude (Anthropic)
+Fremdbestandteile und ihre Lizenzen: THIRD-PARTY-NOTICES.txt. Nutzung auf eigene Gefahr.
+Kein PDF/A, nicht GoBD-konform (siehe README.md).
+Lizenz: GPL-3.0-or-later (Text in der Datei LICENSE).
