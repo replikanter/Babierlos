@@ -16,7 +16,7 @@
   <a href="https://replikant.net/#babierlos_bl"><img src="/.github/bilder/knopf_debian_en.svg" height="56" alt="Download for Debian (.deb package, Debian 13)"></a>
   <a href="https://replikant.net/handbuecher/babierlos_handbuch_en.html"><img src="/.github/bilder/knopf_handbuch_en.svg" height="56" alt="Read the manual"></a>
 </p>
-<p align="center">To download Babierlos, please use these buttons; “Download ZIP” only gives you the source code.</p>
+<p align="center">To download Babierlos, please use these buttons. “Download ZIP” next to “About” only gives you the source code.</p>
 <p align="center"><sub>Version 1.14.1 · beta · free of charge · GPL-3.0-or-later · interface and manual in English and German</sub></p>
 
 ![Main window: filters on the left, the document list in the middle, an open electricity bill with its details on the right](/.github/bilder/babierlos_en.png)
